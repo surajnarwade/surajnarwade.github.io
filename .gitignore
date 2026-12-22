@@ -1,0 +1,17 @@
+# Hugo build output
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# Local tooling and drafts
+.claude/
+docs/
+scripts/
+topics.csv
+content/blog/temp/
