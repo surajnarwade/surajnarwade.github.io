@@ -6,6 +6,7 @@ date = "2016-05-30"
 category = "Meetup"
 author = "Suraj Narwade"
 
+series = ["Machine Learning Begins Here"]
 +++
 
 Python Pune Meetup was held @ [`Amazatic Solutions`](http://amazatic.com/)  and that was about  Part II of Machine learning by [`Sudarshan Gadhave`](https://twitter.com/sudarshan1) on 28th May 2016.

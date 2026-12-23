@@ -5,6 +5,7 @@ description = "A practical post about piping command output in go with lessons, 
 author = "Suraj Narwade"
 date = "2023-09-10T08:03:23.844Z"
 category = "Blog"
+series = ["Linux commands using Golang"]
 +++
 
 In a previous blog post, we learned how to create and run commands in Go. Now, let's explore how to recreate the following command:

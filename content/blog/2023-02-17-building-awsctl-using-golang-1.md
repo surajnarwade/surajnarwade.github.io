@@ -5,6 +5,7 @@ description = "Learn how to build awsctl using golang #1 with a practical walkth
 author = "Suraj Narwade"
 date = "2023-02-17T08:36:32.639Z"
 category = "Blog"
+series = ["Building awsctl"]
 +++
 
 A few days back, I came up with the idea of awsctl CLI which will be kubectl style and will be easy to generate information about aws resources.

@@ -7,6 +7,7 @@ date = "2016-05-01"
 category = "Meetup"
 author = "Suraj Narwade"
 
+series = ["Machine Learning Begins Here"]
 +++
 
 Data is present everywhere at malls, multiplexes, online shopping sites, dating sites, government intelligence almost everywhere that continuously needs to be monitor & analyse, which is very huge data, which cant be analysed by human, at that point machine learning came into picture.

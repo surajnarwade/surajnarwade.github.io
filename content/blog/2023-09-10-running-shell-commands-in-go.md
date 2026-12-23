@@ -5,6 +5,7 @@ description = "A practical post about running shell commands in go using os/exec
 author = "Suraj Narwade"
 date = "2023-09-10T07:52:58.664Z"
 category = "Blog"
+series = ["Linux commands using Golang"]
 +++
 
 Sometimes, there are certain use cases where you may have to run shell commands through a Golang app. This is where the `os/exec` package comes in handy.

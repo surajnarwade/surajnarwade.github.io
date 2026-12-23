@@ -6,6 +6,7 @@ description = "Explore kubernetes: client-go - part-3 and learn the core ideas s
 category = "Blog"
 author = "Suraj Narwade"
 
+series = ["Exploring Kubernetes Client-Go"]
 +++
 
 

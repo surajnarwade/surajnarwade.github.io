@@ -6,6 +6,7 @@ date = "2016-06-26"
 category = "Meetup"
 author = "Suraj Narwade"
 
+series = ["Machine Learning Begins Here"]
 +++
 
 Python Pune Meetup was held @ Red Hat, Pune  and that was about  Part III of Machine learning by [Sudarshan Gadhave](https://twitter.com/sudarshan1) on 25th June 2016.

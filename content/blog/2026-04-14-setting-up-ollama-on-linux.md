@@ -6,6 +6,7 @@ author = "Suraj Narwade"
 date = "2026-04-14"
 category = "Blog"
 tags = ["linux", "ollama", "llm", "ai"]
+series = ["local AI"]
 +++
 
 Running LLMs (large language models) locally is becoming more practical every month. Ollama makes it straightforward to pull, run, and manage models on your own hardware without needing a cloud API key. In this post, I will walk through getting Ollama up and running on a Linux machine.
