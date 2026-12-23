@@ -5,6 +5,7 @@ description = "How I use CoreDNS, Caddy and Docker Compose to give my homelab ap
 author = "Suraj Narwade"
 date = "2026-12-11"
 category = "Blog"
+series = ["homelab"]
 +++
 
 > **Update:** I’ve added a [section on internal HTTPS with Caddy](#internal-https-with-caddy). It covers Docker apps, services running directly on the mini PC, and how to trust the homelab CA on a Mac and iPhone.

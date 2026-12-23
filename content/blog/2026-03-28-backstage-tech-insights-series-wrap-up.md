@@ -1,15 +1,15 @@
 +++
-title = "Backstage Tech Insights #9: Series Wrap-Up"
+title = "Backstage Tech Insights #11: Series Wrap-Up"
 slug = "backstage-tech-insights-series-wrap-up"
-description = "A wrap-up of the Backstage Tech Insights series with links to all eight posts and key takeaways."
+description = "A wrap-up of the Backstage Tech Insights series with links to all ten posts and key takeaways."
 author = "Suraj Narwade"
-date = "2026-03-25"
+date = "2026-12-22"
 category = "Blog"
 tags = ["backstage", "tech-insights", "platform-engineering", "developer-portal"]
 series = ["Backstage Tech Insights"]
 +++
 
-This is the final post in the Backstage Tech Insights series. Over the past eight posts, we went from "what is Tech Insights?" to setting up plugins, retrievers, checks, scorecards, custom retrievers, and production troubleshooting.
+This is the final post in the Backstage Tech Insights series. Over the past ten posts, we went from "what is Tech Insights?" to setting up plugins, retrievers, checks, scorecards, custom retrievers, production troubleshooting, and MCP actions for AI assistants.
 
 Here is everything we covered, with links to each post.
 
@@ -33,6 +33,10 @@ Here is everything we covered, with links to each post.
 
 8. **[Troubleshooting & Production Best Practices](/blog/backstage-tech-insights-troubleshooting-production/)**: Debugging common issues, monitoring retriever health, database maintenance, and hardening Tech Insights for production.
 
+9. **[MCP Actions Plugin](/blog/backstage-tech-insights-mcp-actions-plugin/)**: Exposing Tech Insights data to AI assistants over the Model Context Protocol with a standalone plugin, and how custom tools can turn findings into fixes. (Superseded by #10 for new setups.)
+
+10. **[Built-in MCP Support](/blog/backstage-tech-insights-built-in-mcp-support/)**: Using the MCP actions that now ship in the official Tech Insights backend, with setup, authentication, permissions, and a migration path from the standalone plugin.
+
 ---
 
 ## Key takeaways
@@ -46,6 +50,8 @@ If you take away a few things from this series, let it be these:
 - **Facts first, checks second.** Get the data flowing before worrying about checks. Seeing raw facts often reveals things you did not expect.
 
 - **Custom retrievers unlock the real value.** The built-in metadata retriever is a solid starting point, but the biggest wins come from connecting Tech Insights to your specific tools and systems.
+
+- **Make the data reachable.** Once checks and scorecards exist, expose them to AI assistants over MCP. Read-only access is a safe start, and fixes can come later.
 
 - **Iterate.** Your standards will evolve. Add new retrievers and checks as your platform matures. Remove checks that no longer matter.
 

@@ -6,6 +6,7 @@ author = "Suraj Narwade"
 date = "2026-06-21"
 category = "Blog"
 tags = ["mcp", "hermes-agent", "ticktick", "ai", "automation", "productivity"]
+series = ["local AI"]
 +++
 
 I live in TickTick. Tasks, reminders, the weekly review, all of it. I also run [Hermes Agent](https://hermes-agent.nousresearch.com/) on my machine as an always-on assistant. For a while these two ran in separate worlds. I'd ask Hermes to plan my day, then manually copy things into TickTick like it was 2015.
